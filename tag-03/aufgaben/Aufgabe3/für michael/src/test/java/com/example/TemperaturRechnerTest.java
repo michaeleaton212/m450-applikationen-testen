@@ -1,5 +1,6 @@
 package com.example;
 
+import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 
@@ -18,5 +19,15 @@ public class TemperaturRechnerTest {
     @CsvSource({"32, 0", "212, 100", "-40, -40", "99.5, 37.5", "0, -17.7777778"})
     void rechnetFahrenheitInCelsiusUm(double fahrenheit, double erwartet) {
         assertEquals(erwartet, rechner.fahrenheitZuCelsius(fahrenheit), 0.000001);
+    }
+
+    @Test
+    void rechnetSehrGrosseCelsiuswerteOhneUeberlaufUm() {
+        assertEquals(1.62e308, rechner.celsiusZuFahrenheit(9e307), 1e293);
+    }
+
+    @Test
+    void rechnetSehrGrosseFahrenheitwerteOhneUeberlaufUm() {
+        assertEquals(5.555555555555556e307, rechner.fahrenheitZuCelsius(1e308), 1e293);
     }
 }
