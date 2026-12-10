@@ -44,3 +44,4 @@ Der 19.11.2026 ist unterrichtsfrei. Für diesen Tag gibt es Hausaufgaben.
 
 - [Auftrag 1 – Mockito-Mocks](./tag-04/aufgaben/Auftrag%201/) prüft mit zwei Tests, ob ein Kurs noch Platz hat oder voll ist.
 - [Aufgabe 2 – Mock, Fake und Spy](./tag-04/aufgaben/Aufgabe%202/) enthält zwei Mock-Tests, einen Test mit einer selbst geschriebenen `FakeListe` und einen Spy-Test mit `verify()`. Die Kursmethode bleibt zum selbst Implementieren offen.
+- [Auftrag 3 – Adressbuch testen](./tag-04/aufgaben/Auftrag%203/addressbook-backend-v1-1/addressbook-backend-v1-1/) enthält das Spring-Boot-Projekt mit Java 21 und neun Tests. Der Service-Test verwendet ein gemocktes Repository, der Repository-Test nutzt H2. Die Adressen können nach Nachname, Vorname oder ID verglichen werden. Ein Spy prüft den Aufruf von `getLastname()`.
