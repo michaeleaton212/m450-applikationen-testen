@@ -37,3 +37,10 @@ Der 19.11.2026 ist unterrichtsfrei. Für diesen Tag gibt es Hausaufgaben.
 - [Übung 1 – Rabattlogik und Softwaretests](./tag-02/aufgaben/%C3%9Cbung%201/): Rabattstufen in C# implementieren und mit Äquivalenzklassenanalyse, Grenzwertanalyse und xUnit testen.
 - [Übung 2 – Blackbox, Whitebox und Graybox](./tag-02/aufgaben/%C3%9Cbung%202/README.md): Zehn Testsituationen zuordnen und die Entscheidungen sowie Annahmen begründen.
 - [Übung 3 – Banksoftware in Java testen](./tag-02/aufgaben/%C3%9Cbung3/README.md): Java-Maven-Projekt starten, Blackbox- und Whitebox-Testfälle ableiten, mit JUnit prüfen und Verbesserungen dokumentieren.
+
+## Tag 4
+
+### Aufgaben
+
+- [Auftrag 1 – Mockito-Mocks](./tag-04/aufgaben/Auftrag%201/) prüft mit zwei Tests, ob ein Kurs noch Platz hat oder voll ist.
+- [Aufgabe 2 – Mock, Fake und Spy](./tag-04/aufgaben/Aufgabe%202/) enthält zwei Mock-Tests, einen Test mit einer selbst geschriebenen `FakeListe` und einen Spy-Test mit `verify()`. Die Kursmethode bleibt zum selbst Implementieren offen.
