@@ -1,0 +1,5 @@
+k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)
+GET http://127.0.0.1:8083/students | 6 Sekunden pro Stufe
+1 VU | 54 Requests | Ø 10.58 ms | p95 21.33 ms | Fehler 0.00 % | Checks 100.00 %
+10 VU | 549 Requests | Ø 7.17 ms | p95 21.01 ms | Fehler 0.00 % | Checks 100.00 %
+50 VU | 2804 Requests | Ø 3.53 ms | p95 9.51 ms | Fehler 0.00 % | Checks 100.00 %
